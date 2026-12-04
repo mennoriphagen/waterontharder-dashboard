@@ -1,11 +1,11 @@
 {
-  "zoutniveau": 87,
-  "resterendKg": 13.1,
-  "waterSindsZoutvulling": 7.3,
-  "dagenSindsZoutvulling": 12,
+  "zoutniveau": 86,
+  "resterendKg": 13,
+  "waterSindsZoutvulling": 7.9,
+  "dagenSindsZoutvulling": 13,
   "verwachteNavulling": "25-2-2027",
   "laatsteRegeneratie": "30-11-2026",
-  "capaciteitLiter": 1311,
+  "capaciteitLiter": 1891,
   "capaciteitMax": 2300,
   "zoutVoorraad": 5,
   "zoutVoorraadMax": 9,
@@ -104,5 +104,5 @@
       "water": 19.6
     }
   ],
-  "laatsteUpdate": "3-12-2026, 04:45:05"
+  "laatsteUpdate": "4-12-2026, 02:00:05"
 }
