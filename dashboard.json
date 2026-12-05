@@ -4,8 +4,8 @@
   "waterSindsZoutvulling": 8.4,
   "dagenSindsZoutvulling": 14,
   "verwachteNavulling": "25-2-2027",
-  "laatsteRegeneratie": "30-11-2026",
-  "capaciteitLiter": 2466,
+  "laatsteRegeneratie": "5-12-2026",
+  "capaciteitLiter": 0,
   "capaciteitMax": 2300,
   "zoutVoorraad": 5,
   "zoutVoorraadMax": 9,
@@ -76,6 +76,12 @@
       "liter": 2737,
       "dagen": 4,
       "regenWater": 149
+    },
+    {
+      "datum": "5-12-2026",
+      "liter": 2617,
+      "dagen": 5,
+      "regenWater": 156
     }
   ],
   "zoutvullingen": [
@@ -104,5 +110,5 @@
       "water": 19.6
     }
   ],
-  "laatsteUpdate": "5-12-2026, 02:00:05"
+  "laatsteUpdate": "5-12-2026, 04:45:05"
 }
