@@ -5,7 +5,7 @@
   "dagenSindsZoutvulling": 37,
   "verwachteNavulling": "4-3-2027",
   "laatsteRegeneratie": "26-12-2026",
-  "capaciteitLiter": 1069,
+  "capaciteitLiter": 1076,
   "capaciteitMax": 2300,
   "zoutVoorraad": 5,
   "zoutVoorraadMax": 9,
@@ -134,5 +134,5 @@
       "water": 19.6
     }
   ],
-  "laatsteUpdate": "28-12-2026, 02:00:05"
+  "laatsteUpdate": "28-12-2026, 04:45:05"
 }
